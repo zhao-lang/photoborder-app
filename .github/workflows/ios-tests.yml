@@ -1,0 +1,49 @@
+name: iOS tests
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'PhotoBorder/**'
+      - 'PhotoBorder.xcodeproj/**'
+      - 'Tests/**'
+      - '.github/workflows/ios-tests.yml'
+
+# macOS minutes are expensive: a newer push replaces the run in progress.
+concurrency:
+  group: ios-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build and test in the simulator
+        run: |
+          set -o pipefail
+          xcodebuild -version
+          DEVICE=$(xcrun simctl list devices available | grep -E '^ +iPhone' | tail -1 | grep -oE '[0-9A-F-]{36}')
+          xcodebuild test \
+            -project PhotoBorder.xcodeproj -scheme PhotoBorder \
+            -destination "platform=iOS Simulator,id=$DEVICE" \
+            -parallel-testing-enabled NO -resultBundlePath Tests.xcresult 2>&1 | tee build.log
+      - name: Show errors on the run page
+        if: failure()
+        run: |
+          grep -E 'error:' build.log | sort -u | head -10 | sed "s|$GITHUB_WORKSPACE/||; s|^|::error::|" || true
+      - name: Collect screenshots
+        if: always()
+        run: xcrun xcresulttool export attachments --path Tests.xcresult --output-path screenshots || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: screenshots
+          retention-days: 7
+          if-no-files-found: ignore
