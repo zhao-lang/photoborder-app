@@ -91,8 +91,8 @@ final class CoreTests: XCTestCase {
     }
 
     func testCarouselSlideSizes() {
-        func size(_ ratio: AspectRatio, _ instagram: Bool = true) -> [Int] {
-            let s = CarouselSettings(ratio: ratio, resizeForInstagram: instagram).slideSize
+        func size(_ ratio: AspectRatio, _ recommended: Bool = true) -> [Int] {
+            let s = CarouselSettings(ratio: ratio, usesRecommendedSize: recommended).slideSize
             return [s.width, s.height]
         }
         XCTAssertEqual(size(.r3x4), [1440, 1920])

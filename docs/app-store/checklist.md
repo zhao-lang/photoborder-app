@@ -5,8 +5,7 @@
 - [ ] Join the Apple Developer Program (paid, yearly).
 - [ ] Check that the name "PhotoBorder" is free when you create the app record. Have a second choice ready.
 - [ ] Register the bundle ID `com.nommer.photoborder` in your developer account, and use it for the app record.
-- [ ] Replace the placeholder app icon in `PhotoBorder/Assets.xcassets/AppIcon.appiconset` (1024 × 1024, no transparency).
-- [ ] Decide whether to keep the "Instagram" wording in the app. It only describes image sizes, but it is another company's trademark. Keep it out of the name, keywords and screenshots.
+- [ ] Check that you like the app icon. To change it, edit `design/app-icon.svg` and export it as a 1024 × 1024 PNG without transparency to `PhotoBorder/Assets.xcassets/AppIcon.appiconset/icon.png`.
 
 ## Documents
 

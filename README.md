@@ -7,7 +7,7 @@ Photos are processed on the device and never uploaded.
 (including colors taken from the photo), outline, quality, sharpening and pixel size. Crop and rotate each photo.
 Presets cover white, black, square and passport formats.
 
-**Carousel:** build Instagram slides. Split a photo across two slides, stack two on one, and reorder them.
+**Carousel:** build slides for a swipeable post. Split a photo across two slides, stack two on one, and reorder them.
 
 Exports are JPEGs that keep the original's capture date, camera and **location**.
 

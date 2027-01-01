@@ -152,7 +152,7 @@ struct BorderEditorView: View {
                 if settings.resizeEnabled {
                     PixelField(title: "Longest edge", pixels: $stored.value.maxEdge)
                     if let pixels = settings.ratio.recommendedPixels {
-                        Button("Use Instagram size (\(String(pixels)) px, sharpened)") {
+                        Button("Use recommended size (\(String(pixels)) px, sharpened)") {
                             stored.value.maxEdge = pixels
                             stored.value.style.sharpening = 0.8
                         }

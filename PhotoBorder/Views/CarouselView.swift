@@ -169,8 +169,8 @@ struct CarouselView: View {
                         action: { stored.value.ratio = $0 })
             }
             VStack(alignment: .leading, spacing: 8) {
-                Toggle("Resize for Instagram", isOn: $stored.value.resizeForInstagram)
-                if !settings.resizeForInstagram {
+                Toggle("Use recommended size", isOn: $stored.value.usesRecommendedSize)
+                if !settings.usesRecommendedSize {
                     PixelField(title: "Longest edge", pixels: $stored.value.maxEdge)
                 }
                 Text(verbatim: "\(settings.slideSize.width) × \(settings.slideSize.height) px per slide")

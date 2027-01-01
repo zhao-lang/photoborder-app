@@ -13,7 +13,7 @@ enum AspectRatio: String, CaseIterable, Identifiable, Codable {
     /// Width divided by height; nil for `original` and `custom`.
     var value: Double? { Self.parse(rawValue) }
 
-    /// Longest edge Instagram recommends for this shape.
+    /// Longest edge that suits social media posts of this shape.
     var recommendedPixels: Int? {
         switch self {
         case .r16x9: return 2160
@@ -95,13 +95,13 @@ struct BorderSettings: Equatable, Codable {
 struct CarouselSettings: Equatable, Codable {
     var style = FrameStyle(sharpening: 0.5)
     var ratio = AspectRatio.r3x4
-    var resizeForInstagram = true
+    var usesRecommendedSize = true
     var maxEdge = 2048
 
     var slideSize: (width: Int, height: Int) {
         let ratio = ratio.value ?? 0.75
         let width: Double, height: Double
-        if !resizeForInstagram {
+        if !usesRecommendedSize {
             let edge = Double(max(maxEdge, 1))
             (width, height) = ratio >= 1 ? (edge, edge / ratio) : (edge * ratio, edge)
         } else if ratio >= 1.5 {
