@@ -4,7 +4,7 @@
 
 - [ ] Join the Apple Developer Program (paid, yearly).
 - [ ] Check that the name "PhotoBorder" is free when you create the app record. Have a second choice ready.
-- [ ] Choose a bundle ID. Replace `com.example.photoborder` (two places) in `scripts/generate_project.rb`, then run the script.
+- [ ] Register the bundle ID `com.nommer.photoborder` in your developer account, and use it for the app record.
 - [ ] Replace the placeholder app icon in `PhotoBorder/Assets.xcassets/AppIcon.appiconset` (1024 × 1024, no transparency).
 - [ ] Decide whether to keep the "Instagram" wording in the app. It only describes image sizes, but it is another company's trademark. Keep it out of the name, keywords and screenshots.
 

@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "1F95E4A4B96B27E25A1F6BB2"
+               BlueprintIdentifier = "0F590E22A62164F6C9C5AAB6"
                BuildableName = "PhotoBorder.app"
                BlueprintName = "PhotoBorder"
                ReferencedContainer = "container:PhotoBorder.xcodeproj">
@@ -28,7 +28,7 @@
             buildForAnalyzing = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "579E6177B22E52798313793C"
+               BlueprintIdentifier = "EC431EE316075C088C159A9C"
                BuildableName = "PhotoBorderTests.xctest"
                BlueprintName = "PhotoBorderTests"
                ReferencedContainer = "container:PhotoBorder.xcodeproj">
@@ -44,7 +44,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "1F95E4A4B96B27E25A1F6BB2"
+            BlueprintIdentifier = "0F590E22A62164F6C9C5AAB6"
             BuildableName = "PhotoBorder.app"
             BlueprintName = "PhotoBorder"
             ReferencedContainer = "container:PhotoBorder.xcodeproj">
@@ -55,7 +55,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "579E6177B22E52798313793C"
+               BlueprintIdentifier = "EC431EE316075C088C159A9C"
                BuildableName = "PhotoBorderTests.xctest"
                BlueprintName = "PhotoBorderTests"
                ReferencedContainer = "container:PhotoBorder.xcodeproj">
@@ -65,7 +65,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "DEDB2AEC03E95945268C21BA"
+               BlueprintIdentifier = "59C994CE92E50B70F08DA832"
                BuildableName = "PhotoBorderUITests.xctest"
                BlueprintName = "PhotoBorderUITests"
                ReferencedContainer = "container:PhotoBorder.xcodeproj">
@@ -87,7 +87,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "1F95E4A4B96B27E25A1F6BB2"
+            BlueprintIdentifier = "0F590E22A62164F6C9C5AAB6"
             BuildableName = "PhotoBorder.app"
             BlueprintName = "PhotoBorder"
             ReferencedContainer = "container:PhotoBorder.xcodeproj">
@@ -104,7 +104,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "1F95E4A4B96B27E25A1F6BB2"
+            BlueprintIdentifier = "0F590E22A62164F6C9C5AAB6"
             BuildableName = "PhotoBorder.app"
             BlueprintName = "PhotoBorder"
             ReferencedContainer = "container:PhotoBorder.xcodeproj">

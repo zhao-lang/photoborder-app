@@ -20,7 +20,7 @@ app.add_resources([group.new_file('Assets.xcassets'), group.new_file('PrivacyInf
 
 app.build_configurations.each do |config|
   config.build_settings.merge!(
-    'PRODUCT_BUNDLE_IDENTIFIER' => 'com.example.photoborder',
+    'PRODUCT_BUNDLE_IDENTIFIER' => 'com.nommer.photoborder',
     'PRODUCT_NAME' => '$(TARGET_NAME)',
     'MARKETING_VERSION' => '1.0',
     'CURRENT_PROJECT_VERSION' => '1',
@@ -54,7 +54,7 @@ add_tests = lambda do |name, type, folders, settings|
   end
   target.build_configurations.each do |config|
     config.build_settings.merge!(
-      'PRODUCT_BUNDLE_IDENTIFIER' => "com.example.photoborder.#{name}",
+      'PRODUCT_BUNDLE_IDENTIFIER' => "com.nommer.photoborder.#{name}",
       'PRODUCT_NAME' => '$(TARGET_NAME)',
       'SWIFT_VERSION' => '5.0',
       'CODE_SIGN_STYLE' => 'Automatic',

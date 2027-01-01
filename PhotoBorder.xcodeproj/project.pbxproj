@@ -7,245 +7,245 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0E41F9ECC3E9BFBB17BB13DE /* CropView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9ED49E9306800428514AB23 /* CropView.swift */; };
-		19C201317F767D699BB0D118 /* ScreenTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCAD0E29E06A208127485C01 /* ScreenTests.swift */; };
-		1CE25EEE351861230DF6E900 /* TestImages.swift in Sources */ = {isa = PBXBuildFile; fileRef = D659E78977CC6BCC987EBA34 /* TestImages.swift */; };
-		2EE5AD7E48708D3823ABABED /* StyleControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01E16D09B93EF1151482C9CB /* StyleControls.swift */; };
-		332CC6F704CD359B77017B86 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E551181D1865A06FD7B627 /* Settings.swift */; };
-		3F52B321A9756B5D49CE1E19 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 03F20260158932C4D56FDC49 /* Foundation.framework */; };
-		458BB9B517DB15C107139087 /* Carousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4190CE75F4C77043471816C1 /* Carousel.swift */; };
-		4FCFB3CA986F8230F9CE628E /* PhotoRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCF7FB14078674A968B65336 /* PhotoRenderer.swift */; };
-		63726B71F49BE002431B9DAF /* FramePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7175D7A650505CA4A1613E0 /* FramePreview.swift */; };
-		654DBD16BBB9BAF005C86C1F /* WorkspaceChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC4E4E0395114DF3B2FA20A5 /* WorkspaceChrome.swift */; };
-		6AE7DD6F753539C82895338B /* ExportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70DA85FAFE5CE32D7C6D6669 /* ExportTests.swift */; };
-		8B28C6A98321E5050740AB61 /* SampleMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECC61C7B7A17310D9E3E80F6 /* SampleMode.swift */; };
-		8CBDD89CA212CDB8A50C6B3E /* FrameLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88DDDDA1F02042273EB1C79E /* FrameLayout.swift */; };
-		9AEC8E1D87D911AC62C7BB3D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 072876361D9BA4C71692FF88 /* PrivacyInfo.xcprivacy */; };
-		9DDA2E1485A9C39835AB415A /* Crop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BBE1D4F58A5D43116405003 /* Crop.swift */; };
-		AC23770F4B0EAECF64BD15F5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 03F20260158932C4D56FDC49 /* Foundation.framework */; };
-		B4E9552D117EC7B0BA5EE812 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 03F20260158932C4D56FDC49 /* Foundation.framework */; };
-		BE6DDBD96140A6700CF1AED9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1065C626F396DE0DBD58C6EE /* Assets.xcassets */; };
-		CFEC90B6D2FDE657FFE2C593 /* Workspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE4626C86919A732D6B552A6 /* Workspace.swift */; };
-		E2DB77F50BCF39EB48FFA62B /* PhotoBorderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5239F91B397CCBCBC5C51E10 /* PhotoBorderApp.swift */; };
-		E2FB0BDEB0C0CC043D7D9F56 /* PrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8AC9B64C5CD083C7D04864A /* PrivacyView.swift */; };
-		E69DAE98C323EFC2B66A05C3 /* CoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40A0756A781EEFFD3775934E /* CoreTests.swift */; };
-		E7C1473ECC2B81F584F24E0F /* CarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60A9802090D652B44B2A837E /* CarouselView.swift */; };
-		FA72D99BF9FD14D58987322B /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01F2443E03EA8D5F5E7BD386 /* Palette.swift */; };
-		FEA1F19CC3134DF17A79842A /* BorderEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DDD3CE05F03F258648CD70C /* BorderEditorView.swift */; };
+		132DA57C76DAD1AAC93A3EAB /* ScreenTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5062874448A9EA72B965D56 /* ScreenTests.swift */; };
+		2E83050DF4195F4B5871D4EC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 98DB026ED3865C16446468B8 /* Foundation.framework */; };
+		32A338E5B2FD642416747959 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 98DB026ED3865C16446468B8 /* Foundation.framework */; };
+		3C47DF1B4C121ECA30D97AF0 /* BorderEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 858B7CC6A7CF5C7F7C8E9A25 /* BorderEditorView.swift */; };
+		42475F17379C3E335DB881B5 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E08020326DF065F5BCB033C /* Palette.swift */; };
+		48885A5A16093C8073C66A0E /* FramePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B6B42AD2C10E8BB57041E78 /* FramePreview.swift */; };
+		7DC5B9893EA16740E9C96745 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A91A05E798454126D759AB4 /* Assets.xcassets */; };
+		7FF7F44B59B659E0C454DD80 /* Workspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A2C970CC6ED0BF3D4EC233 /* Workspace.swift */; };
+		81CBA6D7EDDF30503E25BBD1 /* CoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 107CA78B9097DF57725269A6 /* CoreTests.swift */; };
+		832F28B7D343B133FBB56E56 /* FrameLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71121D014A2EC13010EC5719 /* FrameLayout.swift */; };
+		8761CA5430ED1047383C52E8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7B00877C9DFC9125AEBD764F /* PrivacyInfo.xcprivacy */; };
+		8AE0DF4187CEB1FFCCDE3C17 /* ExportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6284F0140F26DF217054DA9 /* ExportTests.swift */; };
+		AB1E830915E285B7ED541C8B /* PhotoRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD50165C72CEF1341CBDFBE /* PhotoRenderer.swift */; };
+		B589088662D0A3E5CFC7D058 /* WorkspaceChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7BCA19FCEBF195F09A34AE1 /* WorkspaceChrome.swift */; };
+		BF5BA5D1B6E19A8A4C44F155 /* TestImages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 919A6AA4A731366C151E1552 /* TestImages.swift */; };
+		C6612F161C75B602D2FB889A /* CarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28BE89C2E5594D985F95F52E /* CarouselView.swift */; };
+		C6F74865D67EB038FC530083 /* PrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E99C15C8CD1F1AC9A0BC1038 /* PrivacyView.swift */; };
+		CE65EF65E27E3C2742371C11 /* SampleMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 393F194B0FE3F6F1B26B0F49 /* SampleMode.swift */; };
+		CE75B76C4CDA715122EF084B /* CropView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9F916F7D79B7C2204970D9A /* CropView.swift */; };
+		D171296684A65C35B1B2AB97 /* Carousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61F17B438CBCC24B9F69006F /* Carousel.swift */; };
+		D76BCED322CEDB66AED7BECA /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E45887F5A3E912D78C569B40 /* Settings.swift */; };
+		E4EAC4A25D0F2EC6205CBD06 /* PhotoBorderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 489627C89B31D2EBE83A2900 /* PhotoBorderApp.swift */; };
+		F531B2DC030383B02E3FA9DF /* StyleControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BFEE463E980441454BAB196 /* StyleControls.swift */; };
+		FA484270525D0207FFB457AB /* Crop.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA7C961EE1287334A99CDC42 /* Crop.swift */; };
+		FE2E95BDB630F9E4D39E38BB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 98DB026ED3865C16446468B8 /* Foundation.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		46A975589FFDF51A1C64D8F6 /* PBXContainerItemProxy */ = {
+		7A92EE9930A78499598D8F2E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 4D053DC82ECDD43CCF2DC145 /* Project object */;
+			containerPortal = 56481230851C84D9867E6996 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 1F95E4A4B96B27E25A1F6BB2;
+			remoteGlobalIDString = 0F590E22A62164F6C9C5AAB6;
 			remoteInfo = PhotoBorder;
 		};
-		60E7618E25C767C4C312EFEE /* PBXContainerItemProxy */ = {
+		FE7F11C8578E47F98B8D16D5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 4D053DC82ECDD43CCF2DC145 /* Project object */;
+			containerPortal = 56481230851C84D9867E6996 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 1F95E4A4B96B27E25A1F6BB2;
+			remoteGlobalIDString = 0F590E22A62164F6C9C5AAB6;
 			remoteInfo = PhotoBorder;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		00E551181D1865A06FD7B627 /* Settings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
-		01E16D09B93EF1151482C9CB /* StyleControls.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StyleControls.swift; sourceTree = "<group>"; };
-		01F2443E03EA8D5F5E7BD386 /* Palette.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
-		03F20260158932C4D56FDC49 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		072876361D9BA4C71692FF88 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		1065C626F396DE0DBD58C6EE /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		2BBE1D4F58A5D43116405003 /* Crop.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Crop.swift; sourceTree = "<group>"; };
-		2CF293CA3DF5AA2BE14D32B1 /* PhotoBorderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhotoBorderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		2E25C813A223B65A92E8CE85 /* PhotoBorder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoBorder.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		40A0756A781EEFFD3775934E /* CoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
-		4190CE75F4C77043471816C1 /* Carousel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Carousel.swift; sourceTree = "<group>"; };
-		5239F91B397CCBCBC5C51E10 /* PhotoBorderApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoBorderApp.swift; sourceTree = "<group>"; };
-		60A9802090D652B44B2A837E /* CarouselView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CarouselView.swift; sourceTree = "<group>"; };
-		70DA85FAFE5CE32D7C6D6669 /* ExportTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExportTests.swift; sourceTree = "<group>"; };
-		7DDD3CE05F03F258648CD70C /* BorderEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BorderEditorView.swift; sourceTree = "<group>"; };
-		88DDDDA1F02042273EB1C79E /* FrameLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FrameLayout.swift; sourceTree = "<group>"; };
-		A7FF00040FCF7DB8F44073FA /* PhotoBorderUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhotoBorderUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		BCF7FB14078674A968B65336 /* PhotoRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoRenderer.swift; sourceTree = "<group>"; };
-		BE4626C86919A732D6B552A6 /* Workspace.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
-		C7175D7A650505CA4A1613E0 /* FramePreview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FramePreview.swift; sourceTree = "<group>"; };
-		C9ED49E9306800428514AB23 /* CropView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CropView.swift; sourceTree = "<group>"; };
-		D659E78977CC6BCC987EBA34 /* TestImages.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TestImages.swift; sourceTree = "<group>"; };
-		D8AC9B64C5CD083C7D04864A /* PrivacyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrivacyView.swift; sourceTree = "<group>"; };
-		DCAD0E29E06A208127485C01 /* ScreenTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScreenTests.swift; sourceTree = "<group>"; };
-		ECC61C7B7A17310D9E3E80F6 /* SampleMode.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SampleMode.swift; sourceTree = "<group>"; };
-		FC4E4E0395114DF3B2FA20A5 /* WorkspaceChrome.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WorkspaceChrome.swift; sourceTree = "<group>"; };
+		0AD50165C72CEF1341CBDFBE /* PhotoRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoRenderer.swift; sourceTree = "<group>"; };
+		107CA78B9097DF57725269A6 /* CoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
+		24A2C970CC6ED0BF3D4EC233 /* Workspace.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
+		28BE89C2E5594D985F95F52E /* CarouselView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CarouselView.swift; sourceTree = "<group>"; };
+		393F194B0FE3F6F1B26B0F49 /* SampleMode.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SampleMode.swift; sourceTree = "<group>"; };
+		3E08020326DF065F5BCB033C /* Palette.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		489627C89B31D2EBE83A2900 /* PhotoBorderApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoBorderApp.swift; sourceTree = "<group>"; };
+		511FC63DED6EC9E7DFACA386 /* PhotoBorderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhotoBorderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B6B42AD2C10E8BB57041E78 /* FramePreview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FramePreview.swift; sourceTree = "<group>"; };
+		61F17B438CBCC24B9F69006F /* Carousel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Carousel.swift; sourceTree = "<group>"; };
+		71121D014A2EC13010EC5719 /* FrameLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FrameLayout.swift; sourceTree = "<group>"; };
+		7A91A05E798454126D759AB4 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7B00877C9DFC9125AEBD764F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		858B7CC6A7CF5C7F7C8E9A25 /* BorderEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BorderEditorView.swift; sourceTree = "<group>"; };
+		8BFEE463E980441454BAB196 /* StyleControls.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StyleControls.swift; sourceTree = "<group>"; };
+		919A6AA4A731366C151E1552 /* TestImages.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TestImages.swift; sourceTree = "<group>"; };
+		98DB026ED3865C16446468B8 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		A5062874448A9EA72B965D56 /* ScreenTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScreenTests.swift; sourceTree = "<group>"; };
+		B7BCA19FCEBF195F09A34AE1 /* WorkspaceChrome.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WorkspaceChrome.swift; sourceTree = "<group>"; };
+		BA7C961EE1287334A99CDC42 /* Crop.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Crop.swift; sourceTree = "<group>"; };
+		C564316BB6C16E1E93247972 /* PhotoBorderUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhotoBorderUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9F916F7D79B7C2204970D9A /* CropView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CropView.swift; sourceTree = "<group>"; };
+		E45887F5A3E912D78C569B40 /* Settings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		E52AB8589154CBE861895359 /* PhotoBorder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoBorder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E99C15C8CD1F1AC9A0BC1038 /* PrivacyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrivacyView.swift; sourceTree = "<group>"; };
+		F6284F0140F26DF217054DA9 /* ExportTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExportTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		61C7283DE7C10E946B7EC945 /* Frameworks */ = {
+		20DF53EAA95DCA8594CFBC70 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AC23770F4B0EAECF64BD15F5 /* Foundation.framework in Frameworks */,
+				2E83050DF4195F4B5871D4EC /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		CFBCC8492C8A0C21903BE57B /* Frameworks */ = {
+		45E768E36973689F7831B4E3 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3F52B321A9756B5D49CE1E19 /* Foundation.framework in Frameworks */,
+				32A338E5B2FD642416747959 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		EA8FE4B4D1F1AF4777D47FD2 /* Frameworks */ = {
+		F0ABC7C8BDD523D523E26531 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B4E9552D117EC7B0BA5EE812 /* Foundation.framework in Frameworks */,
+				FE2E95BDB630F9E4D39E38BB /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1694B2FC7E7F4889F13D41E8 /* Tests */ = {
+		0F4D5D9B25F26194D4F27530 /* PhotoBorder */ = {
 			isa = PBXGroup;
 			children = (
-				FBD7D22CC8D9FDEC2527527B /* BorderCoreTests */,
-				F7E99427D359792421B5285C /* ExportTests */,
-				F2A90DDA6260DAC1A47B2B91 /* ScreenTests */,
-			);
-			name = Tests;
-			path = Tests;
-			sourceTree = "<group>";
-		};
-		2484D8951BACB8A8E9C3D6E4 = {
-			isa = PBXGroup;
-			children = (
-				75ACCE2B4A8D91FC739F74A7 /* Products */,
-				8CF607A718992D993CA4F657 /* Frameworks */,
-				D80E577681AF096C1C95B5F6 /* PhotoBorder */,
-				1694B2FC7E7F4889F13D41E8 /* Tests */,
-			);
-			sourceTree = "<group>";
-		};
-		36713A10136C389DFB53674D /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				03F20260158932C4D56FDC49 /* Foundation.framework */,
-			);
-			name = iOS;
-			sourceTree = "<group>";
-		};
-		75ACCE2B4A8D91FC739F74A7 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				2E25C813A223B65A92E8CE85 /* PhotoBorder.app */,
-				2CF293CA3DF5AA2BE14D32B1 /* PhotoBorderTests.xctest */,
-				A7FF00040FCF7DB8F44073FA /* PhotoBorderUITests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		8CF607A718992D993CA4F657 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				36713A10136C389DFB53674D /* iOS */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		AFA10D9A365CCC275E669072 /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				7DDD3CE05F03F258648CD70C /* BorderEditorView.swift */,
-				60A9802090D652B44B2A837E /* CarouselView.swift */,
-				C9ED49E9306800428514AB23 /* CropView.swift */,
-				C7175D7A650505CA4A1613E0 /* FramePreview.swift */,
-				D8AC9B64C5CD083C7D04864A /* PrivacyView.swift */,
-				01E16D09B93EF1151482C9CB /* StyleControls.swift */,
-				FC4E4E0395114DF3B2FA20A5 /* WorkspaceChrome.swift */,
-			);
-			name = Views;
-			path = Views;
-			sourceTree = "<group>";
-		};
-		CCF5A271350BE0DBC8670C3A /* Core */ = {
-			isa = PBXGroup;
-			children = (
-				4190CE75F4C77043471816C1 /* Carousel.swift */,
-				2BBE1D4F58A5D43116405003 /* Crop.swift */,
-				88DDDDA1F02042273EB1C79E /* FrameLayout.swift */,
-				01F2443E03EA8D5F5E7BD386 /* Palette.swift */,
-				00E551181D1865A06FD7B627 /* Settings.swift */,
-			);
-			name = Core;
-			path = Core;
-			sourceTree = "<group>";
-		};
-		D34577D5EC7BEB326F3A00AC /* App */ = {
-			isa = PBXGroup;
-			children = (
-				5239F91B397CCBCBC5C51E10 /* PhotoBorderApp.swift */,
-				BCF7FB14078674A968B65336 /* PhotoRenderer.swift */,
-				ECC61C7B7A17310D9E3E80F6 /* SampleMode.swift */,
-				BE4626C86919A732D6B552A6 /* Workspace.swift */,
-			);
-			name = App;
-			path = App;
-			sourceTree = "<group>";
-		};
-		D80E577681AF096C1C95B5F6 /* PhotoBorder */ = {
-			isa = PBXGroup;
-			children = (
-				D34577D5EC7BEB326F3A00AC /* App */,
-				CCF5A271350BE0DBC8670C3A /* Core */,
-				AFA10D9A365CCC275E669072 /* Views */,
-				1065C626F396DE0DBD58C6EE /* Assets.xcassets */,
-				072876361D9BA4C71692FF88 /* PrivacyInfo.xcprivacy */,
+				572EE02C119011E2BD6E3B02 /* App */,
+				79DE78DA75A28B196DFF1A25 /* Core */,
+				CAF510218375ADEE4AF42A55 /* Views */,
+				7A91A05E798454126D759AB4 /* Assets.xcassets */,
+				7B00877C9DFC9125AEBD764F /* PrivacyInfo.xcprivacy */,
 			);
 			name = PhotoBorder;
 			path = PhotoBorder;
 			sourceTree = "<group>";
 		};
-		F2A90DDA6260DAC1A47B2B91 /* ScreenTests */ = {
+		33B68C7A93A12FDB356684FA /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				DCAD0E29E06A208127485C01 /* ScreenTests.swift */,
+				534CA9C4CF968D4A663B403C /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4CA300768026774BBF85AD5A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E52AB8589154CBE861895359 /* PhotoBorder.app */,
+				511FC63DED6EC9E7DFACA386 /* PhotoBorderTests.xctest */,
+				C564316BB6C16E1E93247972 /* PhotoBorderUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		534CA9C4CF968D4A663B403C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				98DB026ED3865C16446468B8 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		572EE02C119011E2BD6E3B02 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				489627C89B31D2EBE83A2900 /* PhotoBorderApp.swift */,
+				0AD50165C72CEF1341CBDFBE /* PhotoRenderer.swift */,
+				393F194B0FE3F6F1B26B0F49 /* SampleMode.swift */,
+				24A2C970CC6ED0BF3D4EC233 /* Workspace.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		79DE78DA75A28B196DFF1A25 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				61F17B438CBCC24B9F69006F /* Carousel.swift */,
+				BA7C961EE1287334A99CDC42 /* Crop.swift */,
+				71121D014A2EC13010EC5719 /* FrameLayout.swift */,
+				3E08020326DF065F5BCB033C /* Palette.swift */,
+				E45887F5A3E912D78C569B40 /* Settings.swift */,
+			);
+			name = Core;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		94B972F33212EF5199EA4ACC /* ScreenTests */ = {
+			isa = PBXGroup;
+			children = (
+				A5062874448A9EA72B965D56 /* ScreenTests.swift */,
 			);
 			name = ScreenTests;
 			path = ScreenTests;
 			sourceTree = "<group>";
 		};
-		F7E99427D359792421B5285C /* ExportTests */ = {
+		96EF1A472883DC059752C843 /* BorderCoreTests */ = {
 			isa = PBXGroup;
 			children = (
-				70DA85FAFE5CE32D7C6D6669 /* ExportTests.swift */,
-				D659E78977CC6BCC987EBA34 /* TestImages.swift */,
-			);
-			name = ExportTests;
-			path = ExportTests;
-			sourceTree = "<group>";
-		};
-		FBD7D22CC8D9FDEC2527527B /* BorderCoreTests */ = {
-			isa = PBXGroup;
-			children = (
-				40A0756A781EEFFD3775934E /* CoreTests.swift */,
+				107CA78B9097DF57725269A6 /* CoreTests.swift */,
 			);
 			name = BorderCoreTests;
 			path = BorderCoreTests;
 			sourceTree = "<group>";
 		};
+		AEB925183D02C2C1C8BE40BB /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				96EF1A472883DC059752C843 /* BorderCoreTests */,
+				DA3B4AF771A708AEDD2FFF0A /* ExportTests */,
+				94B972F33212EF5199EA4ACC /* ScreenTests */,
+			);
+			name = Tests;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		CAF510218375ADEE4AF42A55 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				858B7CC6A7CF5C7F7C8E9A25 /* BorderEditorView.swift */,
+				28BE89C2E5594D985F95F52E /* CarouselView.swift */,
+				C9F916F7D79B7C2204970D9A /* CropView.swift */,
+				5B6B42AD2C10E8BB57041E78 /* FramePreview.swift */,
+				E99C15C8CD1F1AC9A0BC1038 /* PrivacyView.swift */,
+				8BFEE463E980441454BAB196 /* StyleControls.swift */,
+				B7BCA19FCEBF195F09A34AE1 /* WorkspaceChrome.swift */,
+			);
+			name = Views;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DA3B4AF771A708AEDD2FFF0A /* ExportTests */ = {
+			isa = PBXGroup;
+			children = (
+				F6284F0140F26DF217054DA9 /* ExportTests.swift */,
+				919A6AA4A731366C151E1552 /* TestImages.swift */,
+			);
+			name = ExportTests;
+			path = ExportTests;
+			sourceTree = "<group>";
+		};
+		DD906FEC2D4475815ED5E8F2 = {
+			isa = PBXGroup;
+			children = (
+				4CA300768026774BBF85AD5A /* Products */,
+				33B68C7A93A12FDB356684FA /* Frameworks */,
+				0F4D5D9B25F26194D4F27530 /* PhotoBorder */,
+				AEB925183D02C2C1C8BE40BB /* Tests */,
+			);
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		1F95E4A4B96B27E25A1F6BB2 /* PhotoBorder */ = {
+		0F590E22A62164F6C9C5AAB6 /* PhotoBorder */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2A51449252D42F52A6A40C6D /* Build configuration list for PBXNativeTarget "PhotoBorder" */;
+			buildConfigurationList = 9D0380DD433A5E037D7078AB /* Build configuration list for PBXNativeTarget "PhotoBorder" */;
 			buildPhases = (
-				FC74758C578A107E8EDCEFE4 /* Sources */,
-				61C7283DE7C10E946B7EC945 /* Frameworks */,
-				1FD57EFA8B9E93CB95928788 /* Resources */,
+				412495B79B690B74DE0B61E0 /* Sources */,
+				20DF53EAA95DCA8594CFBC70 /* Frameworks */,
+				1D3459D20B3CE6E90AFEBB95 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -253,55 +253,55 @@
 			);
 			name = PhotoBorder;
 			productName = PhotoBorder;
-			productReference = 2E25C813A223B65A92E8CE85 /* PhotoBorder.app */;
+			productReference = E52AB8589154CBE861895359 /* PhotoBorder.app */;
 			productType = "com.apple.product-type.application";
 		};
-		579E6177B22E52798313793C /* PhotoBorderTests */ = {
+		59C994CE92E50B70F08DA832 /* PhotoBorderUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 9C8A0B25B4F68C89DFB6653F /* Build configuration list for PBXNativeTarget "PhotoBorderTests" */;
+			buildConfigurationList = C2C96B4C2998BDFD78CE2564 /* Build configuration list for PBXNativeTarget "PhotoBorderUITests" */;
 			buildPhases = (
-				4D24DCF876746EA047E9AF1E /* Sources */,
-				CFBCC8492C8A0C21903BE57B /* Frameworks */,
-				1FEC500349144479FCA8F26E /* Resources */,
+				721B91BB815FF4F381EE7F27 /* Sources */,
+				45E768E36973689F7831B4E3 /* Frameworks */,
+				E408A37BCE505543CC851E84 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				C4AF9CC5BF731583C0838750 /* PBXTargetDependency */,
-			);
-			name = PhotoBorderTests;
-			productName = PhotoBorderTests;
-			productReference = 2CF293CA3DF5AA2BE14D32B1 /* PhotoBorderTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		DEDB2AEC03E95945268C21BA /* PhotoBorderUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 2178C9A7ECFB1E4E0973FB56 /* Build configuration list for PBXNativeTarget "PhotoBorderUITests" */;
-			buildPhases = (
-				267DAD472489587734163CA8 /* Sources */,
-				EA8FE4B4D1F1AF4777D47FD2 /* Frameworks */,
-				1333ADD7E8E79735C94CB060 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				B9D5C3BF840A6731B1EB6D97 /* PBXTargetDependency */,
+				3BD9E1315AE767F655559595 /* PBXTargetDependency */,
 			);
 			name = PhotoBorderUITests;
 			productName = PhotoBorderUITests;
-			productReference = A7FF00040FCF7DB8F44073FA /* PhotoBorderUITests.xctest */;
+			productReference = C564316BB6C16E1E93247972 /* PhotoBorderUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		EC431EE316075C088C159A9C /* PhotoBorderTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7774BEF91222E3F508F48B17 /* Build configuration list for PBXNativeTarget "PhotoBorderTests" */;
+			buildPhases = (
+				D40412F044214098C0427292 /* Sources */,
+				F0ABC7C8BDD523D523E26531 /* Frameworks */,
+				571FB1089A6CE4C806CF7FFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CAE9C2A5D47FA62843BF178F /* PBXTargetDependency */,
+			);
+			name = PhotoBorderTests;
+			productName = PhotoBorderTests;
+			productReference = 511FC63DED6EC9E7DFACA386 /* PhotoBorderTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		4D053DC82ECDD43CCF2DC145 /* Project object */ = {
+		56481230851C84D9867E6996 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 			};
-			buildConfigurationList = 2E5F975B97112571C962F5DC /* Build configuration list for PBXProject "PhotoBorder" */;
+			buildConfigurationList = 8D2C516A977D8A8E6EF6EB80 /* Build configuration list for PBXProject "PhotoBorder" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -309,38 +309,38 @@
 				en,
 				Base,
 			);
-			mainGroup = 2484D8951BACB8A8E9C3D6E4;
+			mainGroup = DD906FEC2D4475815ED5E8F2;
 			minimizedProjectReferenceProxies = 0;
 			preferredProjectObjectVersion = 100;
-			productRefGroup = 75ACCE2B4A8D91FC739F74A7 /* Products */;
+			productRefGroup = 4CA300768026774BBF85AD5A /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				1F95E4A4B96B27E25A1F6BB2 /* PhotoBorder */,
-				579E6177B22E52798313793C /* PhotoBorderTests */,
-				DEDB2AEC03E95945268C21BA /* PhotoBorderUITests */,
+				0F590E22A62164F6C9C5AAB6 /* PhotoBorder */,
+				EC431EE316075C088C159A9C /* PhotoBorderTests */,
+				59C994CE92E50B70F08DA832 /* PhotoBorderUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		1333ADD7E8E79735C94CB060 /* Resources */ = {
+		1D3459D20B3CE6E90AFEBB95 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DC5B9893EA16740E9C96745 /* Assets.xcassets in Resources */,
+				8761CA5430ED1047383C52E8 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		571FB1089A6CE4C806CF7FFA /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		1FD57EFA8B9E93CB95928788 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				BE6DDBD96140A6700CF1AED9 /* Assets.xcassets in Resources */,
-				9AEC8E1D87D911AC62C7BB3D /* PrivacyInfo.xcprivacy in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		1FEC500349144479FCA8F26E /* Resources */ = {
+		E408A37BCE505543CC851E84 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -350,82 +350,126 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		267DAD472489587734163CA8 /* Sources */ = {
+		412495B79B690B74DE0B61E0 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				19C201317F767D699BB0D118 /* ScreenTests.swift in Sources */,
+				E4EAC4A25D0F2EC6205CBD06 /* PhotoBorderApp.swift in Sources */,
+				AB1E830915E285B7ED541C8B /* PhotoRenderer.swift in Sources */,
+				CE65EF65E27E3C2742371C11 /* SampleMode.swift in Sources */,
+				7FF7F44B59B659E0C454DD80 /* Workspace.swift in Sources */,
+				D171296684A65C35B1B2AB97 /* Carousel.swift in Sources */,
+				FA484270525D0207FFB457AB /* Crop.swift in Sources */,
+				832F28B7D343B133FBB56E56 /* FrameLayout.swift in Sources */,
+				42475F17379C3E335DB881B5 /* Palette.swift in Sources */,
+				D76BCED322CEDB66AED7BECA /* Settings.swift in Sources */,
+				3C47DF1B4C121ECA30D97AF0 /* BorderEditorView.swift in Sources */,
+				C6612F161C75B602D2FB889A /* CarouselView.swift in Sources */,
+				CE75B76C4CDA715122EF084B /* CropView.swift in Sources */,
+				48885A5A16093C8073C66A0E /* FramePreview.swift in Sources */,
+				C6F74865D67EB038FC530083 /* PrivacyView.swift in Sources */,
+				F531B2DC030383B02E3FA9DF /* StyleControls.swift in Sources */,
+				B589088662D0A3E5CFC7D058 /* WorkspaceChrome.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		4D24DCF876746EA047E9AF1E /* Sources */ = {
+		721B91BB815FF4F381EE7F27 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E69DAE98C323EFC2B66A05C3 /* CoreTests.swift in Sources */,
-				6AE7DD6F753539C82895338B /* ExportTests.swift in Sources */,
-				1CE25EEE351861230DF6E900 /* TestImages.swift in Sources */,
+				132DA57C76DAD1AAC93A3EAB /* ScreenTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		FC74758C578A107E8EDCEFE4 /* Sources */ = {
+		D40412F044214098C0427292 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E2DB77F50BCF39EB48FFA62B /* PhotoBorderApp.swift in Sources */,
-				4FCFB3CA986F8230F9CE628E /* PhotoRenderer.swift in Sources */,
-				8B28C6A98321E5050740AB61 /* SampleMode.swift in Sources */,
-				CFEC90B6D2FDE657FFE2C593 /* Workspace.swift in Sources */,
-				458BB9B517DB15C107139087 /* Carousel.swift in Sources */,
-				9DDA2E1485A9C39835AB415A /* Crop.swift in Sources */,
-				8CBDD89CA212CDB8A50C6B3E /* FrameLayout.swift in Sources */,
-				FA72D99BF9FD14D58987322B /* Palette.swift in Sources */,
-				332CC6F704CD359B77017B86 /* Settings.swift in Sources */,
-				FEA1F19CC3134DF17A79842A /* BorderEditorView.swift in Sources */,
-				E7C1473ECC2B81F584F24E0F /* CarouselView.swift in Sources */,
-				0E41F9ECC3E9BFBB17BB13DE /* CropView.swift in Sources */,
-				63726B71F49BE002431B9DAF /* FramePreview.swift in Sources */,
-				E2FB0BDEB0C0CC043D7D9F56 /* PrivacyView.swift in Sources */,
-				2EE5AD7E48708D3823ABABED /* StyleControls.swift in Sources */,
-				654DBD16BBB9BAF005C86C1F /* WorkspaceChrome.swift in Sources */,
+				81CBA6D7EDDF30503E25BBD1 /* CoreTests.swift in Sources */,
+				8AE0DF4187CEB1FFCCDE3C17 /* ExportTests.swift in Sources */,
+				BF5BA5D1B6E19A8A4C44F155 /* TestImages.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		B9D5C3BF840A6731B1EB6D97 /* PBXTargetDependency */ = {
+		3BD9E1315AE767F655559595 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = PhotoBorder;
-			target = 1F95E4A4B96B27E25A1F6BB2 /* PhotoBorder */;
-			targetProxy = 46A975589FFDF51A1C64D8F6 /* PBXContainerItemProxy */;
+			target = 0F590E22A62164F6C9C5AAB6 /* PhotoBorder */;
+			targetProxy = FE7F11C8578E47F98B8D16D5 /* PBXContainerItemProxy */;
 		};
-		C4AF9CC5BF731583C0838750 /* PBXTargetDependency */ = {
+		CAE9C2A5D47FA62843BF178F /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = PhotoBorder;
-			target = 1F95E4A4B96B27E25A1F6BB2 /* PhotoBorder */;
-			targetProxy = 60E7618E25C767C4C312EFEE /* PBXContainerItemProxy */;
+			target = 0F590E22A62164F6C9C5AAB6 /* PhotoBorder */;
+			targetProxy = 7A92EE9930A78499598D8F2E /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		2179AE1BAF986CCFC8832A18 /* Release */ = {
+		145B8DD7FC6BC40C7AA13860 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "PhotoBorder saves your finished photos to your library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nommer.photoborder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2607D0C3020DF16F33C4B94A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nommer.photoborder.PhotoBorderTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoBorder.app/PhotoBorder";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3E2630FF69EDD16AB8C2F6EE /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.photoborder.PhotoBorderUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nommer.photoborder.PhotoBorderUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TEST_TARGET_NAME = PhotoBorder;
-				VALIDATE_PRODUCT = YES;
 			};
-			name = Release;
+			name = Debug;
 		};
-		410BA757E63C2261548A3C06 /* Debug */ = {
+		63C25614FFEC5505AFEBF12E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -486,7 +530,7 @@
 			};
 			name = Debug;
 		};
-		50C8D01229E75921F0CE3C88 /* Debug */ = {
+		839C1DE39E036EFFAAFF65E2 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -494,7 +538,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.photoborder.PhotoBorderTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nommer.photoborder.PhotoBorderTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
@@ -502,7 +546,23 @@
 			};
 			name = Debug;
 		};
-		53127D6B2C0B66A7326A7CBB /* Release */ = {
+		894B5CC2BBC42538E538440C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nommer.photoborder.PhotoBorderUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = PhotoBorder;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C076EE36C05B9798CF4895D7 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -556,67 +616,7 @@
 			};
 			name = Release;
 		};
-		7BC28D56F3255F25E5685B1E /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
-				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "PhotoBorder saves your finished photos to your library.";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.photoborder;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		A536450C1EC4D9CC7D58E6A1 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_STYLE = Automatic;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.photoborder.PhotoBorderTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoBorder.app/PhotoBorder";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		BF8F3BEB7F4E3C1A7F1F0363 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_STYLE = Automatic;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.photoborder.PhotoBorderUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_VERSION = 5.0;
-				TEST_TARGET_NAME = PhotoBorder;
-			};
-			name = Debug;
-		};
-		FE3FEEB6A301D27CA7EEDED0 /* Debug */ = {
+		C92BCAF1A43F7287282E3B3E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -636,7 +636,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.photoborder;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nommer.photoborder;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
@@ -647,43 +647,43 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2178C9A7ECFB1E4E0973FB56 /* Build configuration list for PBXNativeTarget "PhotoBorderUITests" */ = {
+		7774BEF91222E3F508F48B17 /* Build configuration list for PBXNativeTarget "PhotoBorderTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2179AE1BAF986CCFC8832A18 /* Release */,
-				BF8F3BEB7F4E3C1A7F1F0363 /* Debug */,
+				2607D0C3020DF16F33C4B94A /* Release */,
+				839C1DE39E036EFFAAFF65E2 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2A51449252D42F52A6A40C6D /* Build configuration list for PBXNativeTarget "PhotoBorder" */ = {
+		8D2C516A977D8A8E6EF6EB80 /* Build configuration list for PBXProject "PhotoBorder" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7BC28D56F3255F25E5685B1E /* Release */,
-				FE3FEEB6A301D27CA7EEDED0 /* Debug */,
+				63C25614FFEC5505AFEBF12E /* Debug */,
+				C076EE36C05B9798CF4895D7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2E5F975B97112571C962F5DC /* Build configuration list for PBXProject "PhotoBorder" */ = {
+		9D0380DD433A5E037D7078AB /* Build configuration list for PBXNativeTarget "PhotoBorder" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				410BA757E63C2261548A3C06 /* Debug */,
-				53127D6B2C0B66A7326A7CBB /* Release */,
+				145B8DD7FC6BC40C7AA13860 /* Release */,
+				C92BCAF1A43F7287282E3B3E /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		9C8A0B25B4F68C89DFB6653F /* Build configuration list for PBXNativeTarget "PhotoBorderTests" */ = {
+		C2C96B4C2998BDFD78CE2564 /* Build configuration list for PBXNativeTarget "PhotoBorderUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A536450C1EC4D9CC7D58E6A1 /* Release */,
-				50C8D01229E75921F0CE3C88 /* Debug */,
+				894B5CC2BBC42538E538440C /* Release */,
+				3E2630FF69EDD16AB8C2F6EE /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 4D053DC82ECDD43CCF2DC145 /* Project object */;
+	rootObject = 56481230851C84D9867E6996 /* Project object */;
 }

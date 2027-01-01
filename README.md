@@ -13,8 +13,7 @@ Exports are JPEGs that keep the original's capture date, camera and **location**
 
 ## Run it
 
-Open `PhotoBorder.xcodeproj` in Xcode 15 or later, choose your team and a unique bundle identifier under
-Signing & Capabilities, then run.
+Open `PhotoBorder.xcodeproj` in Xcode 15 or later, choose your team under Signing & Capabilities, then run.
 
 After adding or removing files, regenerate the project (this resets signing settings, so change those in the script):
 
