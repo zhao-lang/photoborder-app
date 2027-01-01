@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhotoBorder Support</title>
+  <meta name="description" content="Help with the PhotoBorder app.">
+  <style>
+    :root { color-scheme: light dark; --text: #1d1d1f; --muted: #5f5f66; --page: #ffffff; --link: #c0264b; --line: #e3e3e8; }
+    @media (prefers-color-scheme: dark) { :root { --text: #f2f2f5; --muted: #a5a5ad; --page: #161618; --link: #ff8a9e; --line: #333338; } }
+    body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+    h2 { font-size: 1.15rem; margin: 2rem 0 .25rem; }
+    p { margin: 0; }
+    .muted { color: var(--muted); }
+    a { color: var(--link); }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>PhotoBorder Support</h1>
+    <p>Email <a href="mailto:zhao@nommer.io">zhao@nommer.io</a>. Please include your iPhone or iPad model, your iOS version, and what happened.</p>
+    <h2>Saving doesn’t work</h2>
+    <p>Open Settings &gt; Apps &gt; PhotoBorder &gt; Photos (on iOS 17, Settings &gt; PhotoBorder &gt; Photos) and allow the app to add photos.</p>
+    <h2>How is the border measured?</h2>
+    <p>The percentage is both opposite borders together, so 10% gives 5% on each side. It is a share of the finished image’s shorter side, or of the photo’s shorter side with the Original shape.</p>
+    <h2>Why is there more space on two sides?</h2>
+    <p>The app adds space to reach the shape you chose instead of cropping. Choose Original for an even border, or crop the photo first.</p>
+    <h2>Do saved images include my location?</h2>
+    <p>Yes, if the original photo does.</p>
+    <h2>Which passport sizes are there?</h2>
+    <p>2 × 2 in and 35 × 45 mm. The app sets the size only. Check your authority’s rules for the photo itself.</p>
+    <footer class="muted">Nommer, LLC. · <a href="../privacy/">Privacy policy</a></footer>
+  </main>
+</body>
+</html>

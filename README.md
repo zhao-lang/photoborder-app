@@ -28,7 +28,7 @@ stops opening after 7 days and has to be signed again.
 
 ## Publish it
 
-Start with [the App Store checklist](docs/app-store/checklist.md). The same folder has the listing text, privacy policy and support page.
+Start with [the App Store checklist](docs/app-store/checklist.md). The same folder has the listing text. The privacy policy and support page are in `site/` and published with GitHub Pages.
 
 ## Code
 

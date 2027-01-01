@@ -9,8 +9,7 @@
 
 ## Documents
 
-- [ ] Fill in every `[PLACEHOLDER]` in this folder. Find them with `grep -rnE '\[[A-Z ]{4,}\]' docs/app-store`.
-- [ ] Publish `privacy-policy.md` and `support.md` at public web addresses. Links into a private repository won't work.
+- [ ] Check that the [privacy policy](https://zhao-lang.github.io/photoborder-app/privacy/) and [support page](https://zhao-lang.github.io/photoborder-app/support/) open without signing in. Their source is in `site/`, and pushing a change to `main` republishes them.
 - [ ] Have someone qualified read the privacy policy if you need legal certainty. It is a plain description of what the app does.
 - [ ] If you ever add analytics, ads or uploads, update the policy, `PrivacyView.swift`, `PrivacyInfo.xcprivacy` and the App privacy answers.
 

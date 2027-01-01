@@ -50,9 +50,9 @@ PRIVATE
 | Primary category | Photo & Video |
 | Secondary category | Graphics & Design |
 | Copyright | 2027 Nommer, LLC. |
-| Privacy policy URL | [PRIVACY POLICY URL] |
-| Support URL | [SUPPORT URL] |
-| Price | [PRICE OR FREE] |
+| Privacy policy URL | https://zhao-lang.github.io/photoborder-app/privacy/ |
+| Support URL | https://zhao-lang.github.io/photoborder-app/support/ |
+| Price | Free |
 | Version | 1.0 |
 
 ## App privacy answers

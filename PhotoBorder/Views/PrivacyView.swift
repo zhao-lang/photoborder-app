@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// The App Store requires the policy inside the app too. Keep it in step with docs/app-store/privacy-policy.md.
+/// The App Store requires the policy inside the app too. Keep it in step with site/privacy/index.html.
 struct PrivacyView: View {
     @Environment(\.dismiss) private var dismiss
 
