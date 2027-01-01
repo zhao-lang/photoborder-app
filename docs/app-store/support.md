@@ -1,6 +1,6 @@
 # PhotoBorder Support
 
-Email [SUPPORT EMAIL]. Please include your iPhone or iPad model, your iOS version, and what happened.
+Email [zhao@nommer.io](mailto:zhao@nommer.io). Please include your iPhone or iPad model, your iOS version, and what happened.
 
 **Saving doesn't work.** Open Settings > Apps > PhotoBorder > Photos (on iOS 17, Settings > PhotoBorder > Photos) and allow the app to add photos.
 

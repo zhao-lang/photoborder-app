@@ -49,7 +49,7 @@ PRIVATE
 |---|---|
 | Primary category | Photo & Video |
 | Secondary category | Graphics & Design |
-| Copyright | [YEAR] [PUBLISHER NAME] |
+| Copyright | 2027 Nommer, LLC. |
 | Privacy policy URL | [PRIVACY POLICY URL] |
 | Support URL | [SUPPORT URL] |
 | Price | [PRICE OR FREE] |
